@@ -1,0 +1,18 @@
+.slider {
+  width: 500px;
+  height: 300px;
+  margin: 50px auto;
+  background-size: cover;
+  background-position: center;
+  animation: slide 10s infinite;
+}
+
+@keyframes slide {
+
+0% { background-image: url("1.jpg"); }
+25% { background-image: url("2.jpg"); }
+50% { background-image: url("3.jpg"); }
+75% { background-image: url("4.jpg"); }
+100% { background-image: url("5.jpg"); }
+
+}
